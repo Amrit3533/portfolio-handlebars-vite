@@ -1,28 +1,22 @@
 import { defineConfig } from "vite";
+import { resolve } from "path";
 import handlebars from "vite-plugin-handlebars";
-import fs from "fs";
-import path from "path";
 
 export default defineConfig({
   root: "src",
   build: {
     outDir: "../dist",
-    emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, "src/index.html"),
+        about: resolve(__dirname, "src/about.html"),
+        contact: resolve(__dirname, "src/contact.html"),
+      },
+    },
   },
   plugins: [
     handlebars({
-      partialDirectory: "src/templates/partials",
+      partialDirectory: resolve(__dirname, "src/templates/partials"),
     }),
   ],
-
-  // 👇 Tell Vite explicitly to treat all .hbs files as raw assets
-  assetsInclude: ["**/*.hbs"],
-
-  // 👇 Optional: enable file watching for changes
-  server: {
-    open: "/index.html",
-    fs: {
-      allow: [".", path.resolve(__dirname, "src")],
-    },
-  },
 });

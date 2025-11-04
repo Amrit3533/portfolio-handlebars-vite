@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "handlebars": "^4.7.8",
     "vite": "^5.0.0",
     "vite-plugin-handlebars": "^1.6.0"
