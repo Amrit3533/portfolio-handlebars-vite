@@ -1,0 +1,67 @@
+{{> header }}
+{{#> layout title="Contact | Amrit Kumar"}}
+<!-- Contact Section -->
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="contact-card">
+                <div class="row g-4">
+                    <div class="col-md-5 border-end">
+                        <h2 class="fw-bold mb-3 greenCustom">Get in Touch</h2>
+                        <p class="text-muted mb-4">
+                            I’d love to hear from you! Whether you have a project idea, an opportunity, or just want
+                            to connect — drop a message below.
+                        </p>
+                        <div class="contact-info">
+                            <h5 class="amrit-color"><i class="bi bi-envelope-fill me-2 amrit-color"></i>Email</h5>
+                            <p class="text-muted mb-3 ">amritsinghofficial3533@gmail.com</p>
+
+                            <h5 class="amrit-color"><i class="bi bi-telephone-fill me-2 amrit-color"></i>Phone</h5>
+                            <p class="text-muted mb-3">+91 62010 41756</p>
+
+                            <h5 class="amrit-color"><i class="bi bi-geo-alt-fill me-2 amrit-color"></i>Location</h5>
+                            <p class="text-muted">Bhubaneswar, Odisha, India</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-7">
+                        <h2 class="fw-bold mb-3 greenCustom">Send a Message</h2>
+                        <form class="needs-validation">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Enter your name"
+                                    required>
+                                <div class="invalid-feedback">Please enter your name.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email address</label>
+                                <input type="email" class="form-control" id="email" placeholder="Enter your email"
+                                    required>
+                                <div class="invalid-feedback">Please enter a valid email address.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject" placeholder="Enter subject"
+                                    required>
+                                <div class="invalid-feedback">Please enter a subject.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5"
+                                    placeholder="Write your message here..." required></textarea>
+                                <div class="invalid-feedback">Please enter your message.</div>
+                            </div>
+
+                            <button class="btn btn-custom btn-lg w-100 mt-3" type="submit">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{{/layout}}
+{{> footer }}
